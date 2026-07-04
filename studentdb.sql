@@ -1,5 +1,4 @@
 
----
 
 ## 📄 studentdb.sql
 
